@@ -1,0 +1,5 @@
+{
+  "name": "PixelMath Pro",
+  "description": "A retro-styled pixel art converter camera. Upload a photo, and the machine processes it into a nostalgic 16-bit pixel art masterpiece.",
+  "requestFramePermissions": []
+}
